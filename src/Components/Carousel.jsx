@@ -4,15 +4,16 @@ import caro3 from '../images/caro 3.jpg'
 import delivery from "../images/delivery.svg"
 import payment from "../images/payment.svg"
 import time from "../images/time.svg"
+import { Link } from 'react-router-dom'
 
 
 const Carousel = ({user}) => {
     return <>
 
         <div style={{marginTop:"80px"}}>
-            <div className='d-flex justify-content-end me-3'>
+           {user && ( <div className='d-flex justify-content-end me-3'>
                 <p className='fw-medium '>Welcome {user?.lastName}</p>
-            </div>
+            </div>) || <div className='d-flex justify-content-end'><Link className=' me-3 border-0 px-4 py-1 my-2 text-white rounded-2  text-decoration-none' style={{backgroundColor:"#8C1AF6"  }} to='/login' >Login</Link></div>}
             <div id="carouselExampleAutoplaying" className="carousel slide " data-bs-ride="carousel">
                 <div className="carousel-inner">
                     <div className="carousel-item active">

@@ -1,5 +1,5 @@
 import facebook from "../images/facebook.png"
-import group from "../images/group.png"
+import group from "../images/Group.png"
 import insta from "../images/insta.png"
 import x from "../images/x.png"
 import logo from "../images/logo2.png"
